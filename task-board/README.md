@@ -1,12 +1,26 @@
-# React + Vite
+# Task Board 📝
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Trello-style task management board built with **React + Vite**.  
+Users can create lists, add cards, edit tasks, set labels and due dates, and save progress in **localStorage**.
 
-Currently, two official plugins are available:
+## Features
+- ➕ Add new lists & cards
+- 📝 Edit cards with description, labels, and due date
+- 💾 Save board to localStorage
+- ♻️ Reset board to defaults
+- 📱 Responsive design (works on desktop & mobile)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
+- React
+- Vite
+- CSS (custom Trello-style design)
+- Font Awesome icons
 
-## Expanding the ESLint configuration
+## Run Locally
+Clone the project and run it on your computer:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/Hemmykenzy/to-do-list.git
+cd to-do-list
+npm install
+npm run dev
