@@ -7,11 +7,12 @@
 }
 
 body {
-  background: linear-gradient(135deg, #0079bf, #5067c5);
+  background: #001f4d; /* deep blue */
   color: #333;
   min-height: 100vh;
   padding: 20px;
 }
+
 
 .app {
   max-width: 1200px;

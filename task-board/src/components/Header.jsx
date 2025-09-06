@@ -3,10 +3,12 @@ import React from 'react'
 const Header = ({ onSave, onReset }) => {
   return (
     <header className="header">
-      <div className="logo">
-        <i className="fab fa-trello"></i>
-        <h1>Task Board</h1>
-      </div>
+     <div className="logo">
+  <i className="fas fa-clipboard-check"></i>
+  <h1>Task Board</h1>
+</div>
+
+
       <div className="user-actions">
         <button onClick={onSave}>
           <i className="fas fa-save"></i> Save Board
